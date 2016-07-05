@@ -5,7 +5,7 @@ vagrantとvirtualboxをインストールしてください。
 - php 7.0.8
 - apache 2.4.6
 - mariaDB 5.5.47
-- phpmyadmin
+- phpmyadmin 4.4.15
 
 ## mysql(mariaDB)の情報
 id root
