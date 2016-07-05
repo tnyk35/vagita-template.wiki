@@ -1,3 +1,13 @@
+# TODO
+recipeでcakephp3のインストールをできるようにする
+
+参考URL（公式）：http://book.cakephp.org/3.0/ja/quickstart.html
+
+```
+curl -s https://getcomposer.org/installer | php
+php composer.phar create-project --prefer-dist cakephp/app
+```
+
 # 最初に
 vagrantとvirtualboxをインストールしてください。
 
